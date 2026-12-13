@@ -1,0 +1,34 @@
+name: Einsendung
+description: Idee, Szene, Bild, Video, Audio oder Sprachmemo für Offi Park einwerfen
+title: "[Einsendung] "
+labels: ["einsendung", "queue:neu"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Idee / Szene / Pointe
+      description: Ein Satz reicht. Was ist passiert, was ist die Pointe?
+      placeholder: "Auf der Zeil steht einer und erklärt der MyZeil-Fassade die Strompreise …"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link dazu (optional)
+      placeholder: "https://…"
+  - type: textarea
+    id: datei
+    attributes:
+      label: Bild, Video, Audio oder Sprachmemo (optional)
+      description: Datei hier per Drag & Drop in dieses Feld ziehen. Nur eigene oder rechtegeklärte Inhalte.
+  - type: dropdown
+    id: art
+    attributes:
+      label: Was ist es?
+      options:
+        - Straßenszene Frankfurt/Offenbach
+        - Dreistes Format / Trash-Vorlage
+        - Figur oder Spruch
+        - Nachricht des Tages
+        - Internationaler Cut
+        - Sonstiges

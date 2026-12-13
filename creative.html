@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative &amp; Ideen – Offi Park</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">OFFI<span>PARK</span></div><nav><a href="index.html">Start</a><a href="creative.html" aria-current=page>Creative &amp; Ideen</a><a href="redaktion.html">Redaktion</a></nav></header>
+<main>
+<h1>Wirf was rein.</h1>
+<p class="lede">Eine Szene, ein Satz, ein Foto von der Straße, ein Video, ein Sprachmemo,
+ein Link zu dem Trash, den wir übertreffen müssen. Kein Fragebogen – ein Feld reicht,
+Rest ist optional. Was hier reinkommt, landet strukturiert bei den Produktionsagenten
+und wird sofort aufgenommen.</p>
+<form id="einsendung">
+<label for="idee">Deine Idee / Szene / Pointe</label>
+<textarea id="idee" rows="4" placeholder="z. B.: Auf der Zeil steht einer und erklärt der MyZeil-Fassade die Strompreise …" required></textarea>
+<label for="link">Link dazu (optional)</label>
+<input type="url" id="link" placeholder="https://…">
+<label for="datei">Bild, Video oder Audio dazu (optional, mehrere möglich)</label>
+<input type="file" id="datei" multiple accept="image/*,video/*,audio/*" style="display:block;margin:.4rem 0 1rem">
+<div id="vorschau"></div>
+<h2>Sprachmemo</h2>
+<p class="hint">Einfach reinsprechen statt tippen – Pointe, Szene, Figurenstimme. Max. 2 Minuten.</p>
+<p>
+<button class="btn" type="button" id="memo-start">● Sprachmemo aufnehmen</button>
+<button class="btn" type="button" id="memo-stop" disabled>■ Stopp</button>
+<button class="btn" type="button" id="memo-verwerfen" hidden>Verwerfen</button>
+</p>
+<p class="hint" id="memo-status"></p>
+<audio id="memo-audio" controls hidden style="display:block;margin:.4rem 0 1rem"></audio>
+<button class="btn" type="submit">Einwerfen</button>
+<p class="hint" id="status">Ehrlich: Diese statische Seite speichert selbst nichts. „Einwerfen“ öffnet den
+strukturierten Eingang, dort wird die Einsendung mit Datei/Sprachmemo abgeschickt und
+von den Produktionsagenten aufgenommen.</p></form>
+<h2>Was wir suchen</h2>
+<div class="grid">
+<div class="card"><h3>Straßenszenen</h3><p>Frankfurt, Offenbach, Zeil, Bahnhof, Kiosk um 3 Uhr nachts.
+Wo es absurd wird, sind wir richtig.</p></div>
+<div class="card"><h3>Dreiste Formate</h3><p>Der Trash-Reality-Content aus TikTok, Instagram und YouTube Shorts –
+geschickt, damit wir ihn nachspielen und übertreffen.</p></div>
+<div class="card"><h3>Figuren &amp; Sprüche</h3><p>Wer fehlt noch vor der Kamera? Welcher Satz muss fallen?
+Arbeitstitel sind okay, Dreistigkeit ist Pflicht.</p></div></div>
+<script src="einsendung.js"></script></main>
+<footer>Offi Park – animierte Nachrichten-Satire aus Frankfurt und Offenbach. Alle Figuren und Szenen sind frei erfunden; Ähnlichkeiten sind Absicht der Satire, keine Tatsachenbehauptung.
+<br><a href="impressum.html">Impressum, Datenschutz &amp; Rechte an Einsendungen</a></footer>
+</body></html>
